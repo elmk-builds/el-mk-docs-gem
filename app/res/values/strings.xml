@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EL MK Docs Gem</string>
+    <string name="shake_warning">ثبّت إيدك</string>
+    <string name="ocr_unsupported">ميزة OCR وتحويل Office تتطلب مكتبة خارجية وغير متاحة في هذا البناء.</string>
+</resources>
